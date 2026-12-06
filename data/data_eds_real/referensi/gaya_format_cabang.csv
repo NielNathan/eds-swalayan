@@ -1,0 +1,13 @@
+kode_cabang,gaya_format
+JKT-01,"gaya 1: pemisah koma, tanggal YYYY-MM-DD, angka polos, kode seperti SMG-01"
+SBY-01,"gaya 2: pemisah titik koma, BOM UTF-8, tanggal DD/MM/YYYY, 'Rp 1.234.567', kategori huruf besar, kode 'SMG 01'"
+MLG-01,"gaya 3: pemisah koma, kolom berbahasa Inggris, tanggal YYYYMMDD, kategori nama Favorita, kode 'smg_01'"
+BDG-01,"gaya 4: pemisah titik koma, tanggal DD-Mon-YY, desimal koma, kategori huruf kecil dengan spasi, kode 'SMG01'"
+CRB-01,"gaya 1: pemisah koma, tanggal YYYY-MM-DD, angka polos, kode seperti SMG-01"
+PLG-01,"gaya 2: pemisah titik koma, BOM UTF-8, tanggal DD/MM/YYYY, 'Rp 1.234.567', kategori huruf besar, kode 'SMG 01'"
+BGR-01,"gaya 3: pemisah koma, kolom berbahasa Inggris, tanggal YYYYMMDD, kategori nama Favorita, kode 'smg_01'"
+BJM-01,"gaya 4: pemisah titik koma, tanggal DD-Mon-YY, desimal koma, kategori huruf kecil dengan spasi, kode 'SMG01'"
+PDG-01,"gaya 1: pemisah koma, tanggal YYYY-MM-DD, angka polos, kode seperti SMG-01"
+PKU-01,"gaya 2: pemisah titik koma, BOM UTF-8, tanggal DD/MM/YYYY, 'Rp 1.234.567', kategori huruf besar, kode 'SMG 01'"
+JMB-01,"gaya 3: pemisah koma, kolom berbahasa Inggris, tanggal YYYYMMDD, kategori nama Favorita, kode 'smg_01'"
+PTK-01,"gaya 4: pemisah titik koma, tanggal DD-Mon-YY, desimal koma, kategori huruf kecil dengan spasi, kode 'SMG01'"

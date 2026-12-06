@@ -1,0 +1,33 @@
+kode_kategori,nama_standar,departemen,nama_asal_favorita,harga_rata_rata_rp
+OTO,Perlengkapan Kendaraan,Non-Pangan,AUTOMOTIVE,65000
+BYC,Perlengkapan Bayi,Perawatan,BABY CARE,45000
+BTY,Kecantikan,Perawatan,BEAUTY,38000
+BEV,Minuman,Minuman,BEVERAGES,9000
+BKS,Buku,Non-Pangan,BOOKS,75000
+BRD,Roti dan Kue,Makanan Segar,BREAD/BAKERY,12000
+CLB,Perlengkapan Pesta,Non-Pangan,CELEBRATION,30000
+CLN,Pembersih Rumah,Rumah Tangga,CLEANING,18000
+DRY,Susu dan Olahannya,Makanan Segar,DAIRY,16000
+DLI,Makanan Deli,Makanan Segar,DELI,25000
+EGG,Telur,Makanan Segar,EGGS,28000
+FRZ,Makanan Beku,Makanan Segar,FROZEN FOODS,32000
+GR1,Bahan Pokok,Makanan Kemasan,GROCERY I,15000
+GR2,Makanan Kemasan Lain,Makanan Kemasan,GROCERY II,13000
+HRD,Perkakas,Non-Pangan,HARDWARE,55000
+HK1,Peralatan Dapur,Rumah Tangga,HOME AND KITCHEN I,42000
+HK2,Peralatan Rumah,Rumah Tangga,HOME AND KITCHEN II,48000
+HAP,Elektronik Rumah Tangga,Non-Pangan,HOME APPLIANCES,120000
+HCR,Perawatan Rumah,Rumah Tangga,HOME CARE,22000
+LDW,Pakaian Wanita,Non-Pangan,LADIESWEAR,85000
+LGD,Taman dan Kebun,Non-Pangan,LAWN AND GARDEN,35000
+LNG,Pakaian Dalam,Non-Pangan,LINGERIE,50000
+MGZ,Majalah,Non-Pangan,MAGAZINES,40000
+MET,Daging,Makanan Segar,MEATS,95000
+PRC,Perawatan Pribadi,Perawatan,PERSONAL CARE,24000
+PET,Perlengkapan Hewan,Non-Pangan,PET SUPPLIES,36000
+ELC,Elektronik dan Hiburan,Non-Pangan,PLAYERS AND ELECTRONICS,150000
+PLT,Unggas,Makanan Segar,POULTRY,42000
+PRF,Makanan Siap Saji,Makanan Segar,PREPARED FOODS,27000
+PRD,Sayur dan Buah,Makanan Segar,PRODUCE,20000
+SOS,Alat Tulis dan Kantor,Non-Pangan,SCHOOL AND OFFICE SUPPLIES,17000
+SEA,Hasil Laut,Makanan Segar,SEAFOOD,60000

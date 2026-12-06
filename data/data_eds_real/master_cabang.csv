@@ -1,0 +1,13 @@
+kode_cabang,nama_cabang,kota,provinsi,tipe_toko,klaster,store_nbr_asal,kepala_cabang
+JKT-01,Supermarket Jakarta 1,Jakarta,DKI Jakarta,D,13,1,Budi Santoso
+SBY-01,Supermarket Surabaya 1,Surabaya,Jawa Timur,D,1,24,Siti Rahayu
+MLG-01,Supermarket Malang 1,Malang,Jawa Timur,D,9,23,Agus Prasetyo
+BDG-01,Supermarket Bandung 1,Bandung,Jawa Barat,D,2,37,Dewi Lestari
+CRB-01,Supermarket Cirebon 1,Cirebon,Jawa Barat,C,15,12,Rizky Hidayat
+PLG-01,Supermarket Palembang 1,Palembang,Sumatera Selatan,C,3,40,Ratna Wulandari
+BGR-01,Supermarket Bogor 1,Bogor,Jawa Barat,D,4,5,Hendra Gunawan
+BJM-01,Supermarket Banjarmasin 1,Banjarmasin,Kalimantan Selatan,B,10,31,Maya Kusuma
+PDG-01,Supermarket Padang 1,Padang,Sumatera Barat,B,6,11,Andi Wijaya
+PKU-01,Supermarket Pekanbaru 1,Pekanbaru,Riau,D,1,27,Fitri Handayani
+JMB-01,Supermarket Jambi 1,Jambi,Jambi,C,3,54,Bambang Setiawan
+PTK-01,Supermarket Pontianak 1,Pontianak,Kalimantan Barat,E,10,43,Yuli Permata

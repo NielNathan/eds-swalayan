@@ -1,0 +1,5 @@
+# Hanya diperlukan bila ingin membuat ulang dataset dari Favorita (generate_eds_data.py)
+numpy>=1.26
+pandas>=2.0
+reportlab>=4.0
+openpyxl>=3.1

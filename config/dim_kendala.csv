@@ -1,0 +1,9 @@
+kode_kendala,nama_kendala,kelompok,kata_kunci
+antrean_kasir,Antrean kasir panjang pada jam sibuk,Layanan,antrean kasir
+kurang_kasir,Kekurangan tenaga kasir,Layanan,tenaga kasir|kurang kasir
+rak_kosong,Rak kosong pada kategori tertentu,Pasokan,rak kosong
+banjir_akses,Akses jalan menuju toko terganggu genangan air,Pasokan,genangan|banjir
+chiller_rusak,Chiller produk segar bermasalah,Fasilitas,chiller
+ac_mati,Pendingin ruangan area belanja tidak berfungsi,Fasilitas,pendingin ruangan
+parkir_penuh,Area parkir penuh saat akhir pekan,Fasilitas,parkir
+kebersihan,Kebersihan area toko dan toilet menurun,Fasilitas,kebersihan

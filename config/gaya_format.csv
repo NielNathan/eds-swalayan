@@ -1,0 +1,5 @@
+gaya,pemisah,penyandian,nama_kolom,format_tanggal,format_rupiah
+1,",",utf-8,tanggal|kode_cabang|kategori|penjualan_rp,iso,polos
+2,";",utf-8-sig,Tgl|Cabang|Kategori Produk|Omzet,dmy_garis_miring,rp_titik
+3,",",utf-8,date|branch|category|sales_idr,ymd_rapat,polos
+4,";",utf-8,TANGGAL|KODE|JENIS|PENJUALAN,dmy_singkatan,desimal_koma

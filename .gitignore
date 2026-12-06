@@ -1,0 +1,17 @@
+# lingkungan dan cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+# rahasia dan keluaran lokal
+.env
+*.log
+# folder kerja yang dibuat saat menjalankan demo atau saat ada berkas rusak
+data_masuk/
+galat/
+# data hasil generate ulang (data/data_eds_real sengaja ikut repositori)
+data_eds/
+data_eds_baru/
+# berkas sistem
+.DS_Store
+Thumbs.db

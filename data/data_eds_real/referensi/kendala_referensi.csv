@@ -1,0 +1,45 @@
+kode_cabang,tahun,bulan,kode_kendala,nama_kendala,kategori_terkait,durasi_hari
+JKT-01,2022,8,banjir_akses,Akses jalan menuju toko terganggu genangan air,,1
+JKT-01,2022,8,kebersihan,Kebersihan area toko dan toilet menurun,,6
+JKT-01,2023,7,ac_mati,Pendingin ruangan area belanja tidak berfungsi,,2
+SBY-01,2023,5,chiller_rusak,Chiller produk segar bermasalah,,3
+SBY-01,2023,6,parkir_penuh,Area parkir penuh saat akhir pekan,,2
+SBY-01,2023,7,kurang_kasir,Kekurangan tenaga kasir,,6
+MLG-01,2023,1,parkir_penuh,Area parkir penuh saat akhir pekan,,1
+MLG-01,2023,4,kebersihan,Kebersihan area toko dan toilet menurun,,1
+MLG-01,2023,5,kurang_kasir,Kekurangan tenaga kasir,,3
+BDG-01,2022,12,kurang_kasir,Kekurangan tenaga kasir,,2
+BDG-01,2023,1,chiller_rusak,Chiller produk segar bermasalah,,3
+BDG-01,2023,4,ac_mati,Pendingin ruangan area belanja tidak berfungsi,,4
+BDG-01,2023,4,parkir_penuh,Area parkir penuh saat akhir pekan,,2
+CRB-01,2023,4,kebersihan,Kebersihan area toko dan toilet menurun,,2
+CRB-01,2023,7,banjir_akses,Akses jalan menuju toko terganggu genangan air,,3
+PLG-01,2023,3,parkir_penuh,Area parkir penuh saat akhir pekan,,6
+PLG-01,2023,4,antrean_kasir,Antrean kasir panjang pada jam sibuk,,5
+PLG-01,2023,5,antrean_kasir,Antrean kasir panjang pada jam sibuk,,4
+BGR-01,2022,8,banjir_akses,Akses jalan menuju toko terganggu genangan air,,5
+BGR-01,2022,11,chiller_rusak,Chiller produk segar bermasalah,,4
+BGR-01,2023,2,parkir_penuh,Area parkir penuh saat akhir pekan,,1
+BGR-01,2023,3,kebersihan,Kebersihan area toko dan toilet menurun,,4
+BGR-01,2023,5,banjir_akses,Akses jalan menuju toko terganggu genangan air,,3
+BGR-01,2023,6,ac_mati,Pendingin ruangan area belanja tidak berfungsi,,2
+BJM-01,2023,3,ac_mati,Pendingin ruangan area belanja tidak berfungsi,,6
+BJM-01,2023,3,banjir_akses,Akses jalan menuju toko terganggu genangan air,,1
+BJM-01,2023,7,banjir_akses,Akses jalan menuju toko terganggu genangan air,,3
+PDG-01,2023,3,parkir_penuh,Area parkir penuh saat akhir pekan,,1
+PDG-01,2023,4,rak_kosong,Rak kosong pada kategori kecantikan,Kecantikan,3
+PDG-01,2023,5,kebersihan,Kebersihan area toko dan toilet menurun,,1
+PDG-01,2023,5,kurang_kasir,Kekurangan tenaga kasir,,5
+PKU-01,2023,2,antrean_kasir,Antrean kasir panjang pada jam sibuk,,1
+PKU-01,2023,3,parkir_penuh,Area parkir penuh saat akhir pekan,,2
+PKU-01,2023,4,rak_kosong,Rak kosong pada kategori bahan pokok,Bahan Pokok,4
+PKU-01,2023,6,banjir_akses,Akses jalan menuju toko terganggu genangan air,,6
+PKU-01,2023,6,kebersihan,Kebersihan area toko dan toilet menurun,,5
+JMB-01,2022,10,chiller_rusak,Chiller produk segar bermasalah,,1
+JMB-01,2023,1,kurang_kasir,Kekurangan tenaga kasir,,6
+JMB-01,2023,2,kebersihan,Kebersihan area toko dan toilet menurun,,4
+PTK-01,2022,10,antrean_kasir,Antrean kasir panjang pada jam sibuk,,2
+PTK-01,2022,11,ac_mati,Pendingin ruangan area belanja tidak berfungsi,,5
+PTK-01,2022,12,chiller_rusak,Chiller produk segar bermasalah,,5
+PTK-01,2023,3,chiller_rusak,Chiller produk segar bermasalah,,3
+PTK-01,2023,5,rak_kosong,Rak kosong pada kategori pakaian wanita,Pakaian Wanita,6
